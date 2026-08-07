@@ -8,6 +8,7 @@ pygame.display.set_caption("Ping Pong")
 clock = pygame.time.Clock()
 font = pygame.font.Font(None, 48)
 font2 = pygame.font.Font(None,64)
+
 velocity = [3.5, 3.5]
 running = True
 pos2 = [20,0]
